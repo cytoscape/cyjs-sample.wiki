@@ -22,7 +22,7 @@ To build this sample app, you need to install the following tools before buildin
 #### Quick Start Guide
 1. Clone project:
 
-  `git clone `
+  `git clone git@github.com:cytoscape/cyjs-sample.git`
 
 1. npm install
 1. bower install
