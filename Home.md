@@ -8,6 +8,6 @@ Stay tuned...
 
 ### Contents
 
-* Build project
+* [Build project](Build-Sample-Project)
 * Sample site
 * 
