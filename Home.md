@@ -1,1 +1,1 @@
-Welcome to the cyjs-sample wiki!
+## Sample Web Application for Visualizing Network Data in Cytoscape.js 
