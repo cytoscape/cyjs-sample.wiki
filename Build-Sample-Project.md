@@ -16,15 +16,19 @@ To make this sample more realistic, this project uses lots of modern web develop
 To build this sample app, you need to install the following tools before building:
 
 * [Git](http://git-scm.com/)
+* [Grunt](http://gruntjs.com/)
 * [Node.js](http://nodejs.org/)
 * [Ruby](https://www.ruby-lang.org/en/) and [Compass](http://compass-style.org/) (to compile [Sass](http://sass-lang.com/) files)
+
+Also, I recommend to install yeoman if you want to build your own application based on this sample:
+
+  `npm install -g yo`
 
 #### Quick Start Guide
 1. Clone project:
 
   `git clone git@github.com:cytoscape/cyjs-sample.git`
-
-1. npm install
+1. Install required npm install
 1. bower install
 1. grunt server
 
