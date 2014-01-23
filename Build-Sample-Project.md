@@ -15,17 +15,18 @@ To make this sample more realistic, this project uses lots of modern web develop
 #### Prerequisites
 To build this sample app, you need to install the following tools before building:
 
+* [Git](http://git-scm.com/)
 * [Node.js](http://nodejs.org/)
-* Ruby and [Compass](http://compass-style.org/) (to compile [Sass](http://sass-lang.com/) files)
+* [Ruby](https://www.ruby-lang.org/en/) and [Compass](http://compass-style.org/) (to compile [Sass](http://sass-lang.com/) files)
 
 #### Quick Start Guide
 1. Clone project:
+
   `git clone `
+
 1. npm install
 1. bower install
-1. grunt
 1. grunt server
-
 
 
 ### Deploy to Your Server
