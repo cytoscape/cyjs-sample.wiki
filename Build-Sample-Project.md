@@ -28,9 +28,15 @@ Also, I recommend to install yeoman if you want to build your own application ba
 1. Clone project:
 
   `git clone git@github.com:cytoscape/cyjs-sample.git`
-1. Install required npm install
-1. bower install
-1. grunt server
+1. Install required node.js packages:
+
+  `npm install`
+1. Install dependencies by bower:
+
+  `bower install`
+1. Run application:
+
+  `grunt server`
 
 
 ### Deploy to Your Server
