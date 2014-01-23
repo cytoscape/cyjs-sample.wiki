@@ -6,24 +6,21 @@ To make this sample more realistic, this project uses lots of modern web develop
 * [Yeoman](http://yeoman.io/)
 * [Grunt](http://gruntjs.com/)
 * [Bower](http://bower.io/)
-* AngularJS
-* Node.js
-* Bootstrap
-
+* [AngularJS](http://angularjs.org/)
+* [Node.js](http://nodejs.org/)
+* [Bootstrap](http://getbootstrap.com/)
 
 ### Build Sample Project
+
 #### Prerequisites
-Since this is a web application you need to know 
+To build this sample app, you need to install the following tools before building:
 
-#### Install Build Tools
-To build 
-* Node.js
-* Grunt.js
-* Ruby
-* Compass
+* [Node.js](http://nodejs.org/)
+* Ruby and [Compass](http://compass-style.org/) (to compile [Sass](http://sass-lang.com/) files)
 
-1. Clone project
-`git clone `
+#### Quick Start Guide
+1. Clone project:
+  `git clone `
 1. npm install
 1. bower install
 1. grunt
