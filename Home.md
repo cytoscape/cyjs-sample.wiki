@@ -5,5 +5,6 @@
 
 ### Contents
 * [Build project](Build-Sample-Project)
-* Sample Site
+* [Visualize Network Created in Cytoscape 3.1.x](Visualize-Cytoscape-Network)
+    * Sample Site
 * [Create your own web application](Create-Your-Own-Web-Application)
