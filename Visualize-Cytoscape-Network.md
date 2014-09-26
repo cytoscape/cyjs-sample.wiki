@@ -15,7 +15,10 @@ As a simple example to reproduce a network visualization created with Cytoscape,
 1. Select __File &rarr; Import &rarr; Network__ and import the KGML file.
 1. Cytoscape automatically reproduce the pathway diagram based on the graphics information in the KGML file.  This is done by creating custom Visual Style for KEGG pathways.
 
+![](http://cl.ly/XjZU/kegg_tca_human_cytoscape.png)
+
+
 ### Export Data 
 Now you have a Cytoscape version of network view.  You can export it to PDF or other static image files, but here, we export it as JSON for web-based interactive web visualization.
 
-1. Select __File &rarr; Export &rarr; Network and View
+1. Select __File &rarr; Export &rarr; Network and View...__ and from the export file type selector, select __*Cytoscape.js JSON (.cyjs)*__.
