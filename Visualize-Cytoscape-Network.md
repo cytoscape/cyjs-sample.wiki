@@ -21,4 +21,8 @@ As a simple example to reproduce a network visualization created with Cytoscape,
 ### Export Data 
 Now you have a Cytoscape version of network view.  You can export it to PDF or other static image files, but here, we export it as JSON for web-based interactive web visualization.
 
-1. Select __File &rarr; Export &rarr; Network and View...__ and from the export file type selector, select __*Cytoscape.js JSON (.cyjs)*__.
+1. Select __File &rarr; Export &rarr; Network and View...__ and from the export file type selector, select __*Cytoscape.js JSON (.cyjs)*__.  This generates a Cytoscape.js-style JSON file including network and table data.
+1. Select __File &rarr; Export &rarr; Style...__ and choose __*Style for cytoscape.js*__ for file format.  This generates Visual Styles converted into Cytoscape.js compatible JSON style objects.
+
+### Visualize the Data with Template
+
