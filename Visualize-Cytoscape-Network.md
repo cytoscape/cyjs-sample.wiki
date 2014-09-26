@@ -1,4 +1,4 @@
-## Visualize Network Created in Cytoscape 3.1.x
+## Visualize Network Created in Cytoscape
 From version 3.1.0, Cytoscape can export network/table data and Visual Styles into Cytoscape.js JSON files.  In this section, I will discuss how to visualize the exported JSON files with this template web application project. 
 
 ### Sample Workflow
