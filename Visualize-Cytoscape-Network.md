@@ -25,4 +25,20 @@ Now you have a Cytoscape version of network view.  You can export it to PDF or o
 1. Select __File &rarr; Export &rarr; Style...__ and choose __*Style for cytoscape.js*__ for file format.  This generates Visual Styles converted into Cytoscape.js compatible JSON style objects.
 
 ### Visualize the Data with Template
+1. Build the template by following [these steps](Build-Sample-Project).
+1. Put network (.cyjs) and style (.json) files to _app/data_ directory.
+1. Update file names in the source file: __*app/scripts/controllers.main.js*__.  
+```javascript
+var NETWORK_FILE = 'data/gal.cyjs';
+var VISUAL_STYLE_FILE = 'data/galvs.json';
+var DEFAULT_VISUAL_STYLE = 'default';
+```
 
+* NETWORK_FILE: Network JSON file name
+* VISUAL_STYLE_FILE: Visual style JSON file name
+* DEFAULT_VISUAL_STYLE: Name of the Visual Style used as the default
+
+### Visualize the Files
+```
+grunt serve
+```
