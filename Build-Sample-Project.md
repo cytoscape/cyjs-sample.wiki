@@ -36,7 +36,4 @@ Also, I recommend to install yeoman if you want to build your own application ba
   `bower install`
 1. Run application:
 
-  `grunt server`
-
-
-### Deploy to Your Server
+  `grunt serve`
