@@ -27,7 +27,7 @@ Also, I recommend to install yeoman if you want to build your own application ba
 #### Quick Start Guide
 1. Clone project:
 
-  `git clone git@github.com:cytoscape/cyjs-sample.git`
+  `git clone https://github.com/cytoscape/cyjs-sample`
 1. Install required node.js packages:
 
   `npm install`
