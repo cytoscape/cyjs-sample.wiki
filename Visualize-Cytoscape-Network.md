@@ -27,7 +27,7 @@ Now you have a Cytoscape version of network view.  You can export it to PDF or o
 ### Visualize the Data with Template
 1. Build the template by following [these steps](Build-Sample-Project).
 1. Put network (.cyjs) and style (.json) files to _app/data_ directory.
-1. Update file names in the source file: __*app/scripts/controllers.main.js*__.  
+1. Update file names in the source file: __*app/scripts/controllers/main.js*__.  
 ```javascript
 var NETWORK_FILE = 'data/gal.cyjs';
 var VISUAL_STYLE_FILE = 'data/galvs.json';
