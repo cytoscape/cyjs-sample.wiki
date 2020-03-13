@@ -1,1 +1,1 @@
-hola test
+npm install -g yo
